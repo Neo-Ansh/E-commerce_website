@@ -1,12 +1,4 @@
-<h1 align="center">E-Commerce Store 🛒</h1>
-
-![Demo App](/frontend/public/screenshot-for-readme.png)
-
-👉 [Video Tutorial on YouTube](https://youtu.be/sX57TLIPNx8)
-
----
-
-## ✅ About This Project
+ ✅ About This Project
 
 A full-stack **MERN (MongoDB, Express, React, Node.js)** e-commerce store with advanced features:
   
